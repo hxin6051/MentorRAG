@@ -7,7 +7,7 @@ An LLM-based Retrieval-Augmented Generation (RAG) component for education, suppo
 - **Two RAG Modes**: SimpleRAG (simple & efficient) and AgenticRAG (intelligent reasoning)
 - **Multi-LLM Support**: OpenAI GPT series, Google Gemini, Ollama local models
 - **Multiple Document Formats**: PDF, DOCX, DOC, TXT, Markdown
-- **Teacher Persona Customization**: Custom teacher name, subject, grade level, teaching style
+- **Teacher Persona Customization**: Custom mentor name, topics, qualifications, instructing style
 - **Multi-turn Conversation**: Context-aware continuous Q&A
 - **Vector Store Persistence**: Avoid repeated embedding, fast knowledge base loading
 
@@ -238,3 +238,4 @@ teacher = PRESET_TEACHERS["chemistry_senior"]  # High School Chemistry
 ## License
 
 MIT
+
